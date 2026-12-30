@@ -1,0 +1,8 @@
+# When does a large heat capacity help erase a memory?
+
+Two reservoirs have the same limiting distribution of energy per spin and the same leading heat capacity. One resets a growing memory with vanishing excess heat. In the other, even the best unrestricted unitary dissipates a diverging excess.
+
+Begin with README.md. Use science/results.md for hypotheses, resource accounting and statements.
+Read science/isolated-bands.md for why the sparse register cannot absorb the string cheaply. Keep the assumptions in science/results.md with any quotation of the result.
+For study follow learning/README.md through M01–M30. Check prior work in references/README.md.
+Use verification/README.md to interpret verification/check.py. Finite examples test mechanisms and conventions.
