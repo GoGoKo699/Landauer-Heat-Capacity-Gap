@@ -6,3 +6,6 @@ Begin with README.md. Use science/results.md for hypotheses, resource accounting
 Read science/isolated-bands.md for why the sparse register cannot absorb the string cheaply. Keep the assumptions in science/results.md with any quotation of the result.
 For study follow learning/README.md through M01–M30. Check prior work in references/README.md.
 Use verification/README.md to interpret verification/check.py. Finite examples test mechanisms and conventions.
+
+Reset heat for overlapping bands — science/periodic-shells.md
+With k = ⌊√N⌋ the limiting heat above k ln 2 is 0.53948439… at spacing 2k and zero at spacing k. The smooth expression gives only 0.50224643… at 2k.

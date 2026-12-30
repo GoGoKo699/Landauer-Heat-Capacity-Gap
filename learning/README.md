@@ -73,3 +73,9 @@ Read each entry after the preceding one. The first group builds the vocabulary f
 **M30 · What is hidden by capacity?** Relate the two costs to accessible degeneracies.
 
 [Overview](../README.md) · [Sources](../references/README.md)
+
+## Reset heat for overlapping bands
+
+Use [John Watrous, *The Theory of Quantum Information* (2018)](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf), §§3.3 and 4.3 alongside the existing milestones. Add the register label to the excited-spin count. Compare the true cumulative ranks just above and below a nominal shell. Which tail estimate remains valid for counts?
+
+[Work through the argument](../science/periodic-shells.md).
