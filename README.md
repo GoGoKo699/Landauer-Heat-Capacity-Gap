@@ -17,6 +17,14 @@ The dense register absorbs the bit string directly into its degeneracy. In the s
 - [Learning guide and 30 milestones](learning/README.md) · [Bibliography and comparisons](references/README.md) · [Reader map](llms.txt)
 - Run `python3 verification/check.py` from the repository root. [Requirements and expected output](verification/README.md)
 
+## Reset heat for overlapping bands
+
+With k = ⌊√N⌋ the limiting heat above k ln 2 is 0.53948439… at spacing 2k and zero at spacing k. The smooth expression gives only 0.50224643… at 2k.
+
+The engineered register fixes the Gibbs envelope and the band spacing. See also [Landauer-Bath-Threshold](https://github.com/GoGoKo699/Landauer-Bath-Threshold). The spin bath supplies the discrete rank law inside a shell and a channel test for worst-case inputs.
+
+[Result and argument](science/periodic-shells.md) · [Reproducible checks](verification/check_periodic_shells.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
